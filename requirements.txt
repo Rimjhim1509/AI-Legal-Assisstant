@@ -1,0 +1,9 @@
+openai
+langchain
+fitz
+deep-translator
+pandas
+
+concurrent-log-handler
+langchain-community
+langchain-openai
